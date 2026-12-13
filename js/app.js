@@ -94,7 +94,7 @@
       <p>Gift wrapping can be added in your cart.</p>
       <a class="btn gold" href="#/shop">Find a gift</a>
     </div></section>
-    ${section('New arrivals', `<p class="hint"><span class="ph">[Sample selection: choose your real new arrivals]</span></p>` + grid(['nurah-bakhoor', 'abu-haami-set', 'kannauj-set', 'hamidi-black-musk'].map(byId)), '#/shop?sort=new')}`;
+    ${section('New arrivals', `<p class="hint"><span class="ph">[Sample selection: choose your real new arrivals]</span></p>` + grid(['discovery-kit', 'gift-collection', 'monthly-fragrance-collection', 'nurah-bakhoor'].map(byId)), '#/shop?sort=new')}`;
   }
 
   const SORTS = { featured: 'Featured', new: 'Newest', low: 'Price: low to high', high: 'Price: high to low', name: 'Name: A to Z' };

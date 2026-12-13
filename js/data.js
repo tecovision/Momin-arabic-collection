@@ -96,5 +96,15 @@ const PRODUCTS = [
     desc: 'Black musk muattar in a ribbed jar with a gold lid. The burner shown is not listed as part of the product.' },
   { id: 'nurah-bakhoor', name: 'Nurah Gissah Oud Bakhoor', cat: 'bakhoor', brand: 'Nurah', price: 450, sample: true,
     imgs: ['nurah'], size: '[weight to be added]', notes: null, illustrative: true,
-    desc: 'Gissah oud bakhoor in an amber jar. The burner and tongs shown are not listed as part of the product.' }
+    desc: 'Gissah oud bakhoor in an amber jar. The burner and tongs shown are not listed as part of the product.' },
+
+  { id: 'monthly-fragrance-collection', name: 'Monthly Fragrance Collection', cat: 'perfumes', brand: 'Momin', price: 999, sample: true,
+    imgs: ['monthly-collection'], size: '[number of roll-ons and bottle size to be added]', notes: null, illustrative: true,
+    desc: 'A selection of oud roll-on perfume oils. [Explain what is sent each month and how customers join.]' },
+  { id: 'gift-collection', name: 'Gift Collection', cat: 'perfumes', brand: 'Arabian Oud', price: 4500, sample: true,
+    imgs: ['gift-collection'], size: '[bottle sizes to be added]', notes: null, illustrative: true,
+    desc: 'Three spray perfumes and three oil bottles with a dark lattice-work presentation box.' },
+  { id: 'discovery-kit', name: 'Fragrance Discovery Kit', cat: 'perfumes', brand: 'Aden', price: 1200, sample: true,
+    imgs: ['discovery-kit'], size: 'Set of 6 · [bottle size to be added]', notes: null, illustrative: true,
+    desc: 'Six attars to try: Jannatul Firdaus, Shamama, Kesar Chandan, Asli Gulaab, Heena and Majmua.' }
 ];
