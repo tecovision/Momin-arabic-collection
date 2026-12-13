@@ -87,7 +87,7 @@
     </section>
     ${section('Shop by category', `<ul class="cats">${CATEGORIES.map(c => `<li><a href="#/shop?cat=${c.id}">
       <span class="arch">${picture(c.img, '')}</span><span>${esc(c.name)}</span></a></li>`).join('')}</ul>`)}
-    ${section('Best sellers', `<p class="hint"><span class="ph">[Sample selection: choose your real best sellers]</span></p>` + grid(PRODUCTS.filter(p => p.best).slice(0, 4)), '#/shop')}
+    ${section('Best sellers', grid(PRODUCTS.filter(p => p.best).slice(0, 4)), '#/shop')}
     <section class="band"><div class="wrap">
       <h2>Ramadan &amp; Eid</h2>
       <p>Gift sets, bakhoor and thobes for the blessed season. <span class="ph">[Add offer details]</span></p>

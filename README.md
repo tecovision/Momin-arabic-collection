@@ -13,7 +13,7 @@ Open `index.html` in a browser. There is no build step. To host it, upload this 
 - [ ] Scent notes, bottle sizes and stick counts
 - [ ] Thobe products: your own photos (stock ones for now), colors, fabric, care, size chart
 - [ ] Your own photos and details for oud products and miswak (stock photos for now)
-- [ ] Choose real best sellers (`best: true`) and new arrivals
+- [ ] Choose real new arrivals (best sellers are set with `best: true`)
 - [ ] Ramadan and Eid offer text and dates
 - [ ] Shipping, payment and returns policy
 - [ ] Opening hours and "our story"
