@@ -13,7 +13,6 @@ Each was cropped to 4:5; the miswak photo was also cropped in to the sticks.
 | stk-thobe-eid | https://www.pexels.com/photo/34171711/ |
 | cat-thobes | https://www.pexels.com/photo/36486682/ |
 | cat-perfumes | https://www.pexels.com/photo/8796359/ |
-| cat-bakhoor | https://www.pexels.com/photo/17860048/ |
 | cat-accessories | https://www.pexels.com/photo/36274734/ |
 
 All other images were supplied by the shop.

@@ -28,10 +28,6 @@ const thobe = (id, name, price, img) => ({
 
 /* Order matters: "Newest" sorting shows later entries first. */
 const PRODUCTS = [
-  { id: 'jannet-el-firdaus', name: 'Jannet El Firdaus Perfume Oil', cat: 'perfumes', brand: 'Swiss Arabian', price: 250, sample: true,
-    imgs: ['jannet-black-blue', 'jannet-white-red'], size: null, notes: null, best: true,
-    options: { label: 'Pack', values: [['Black'], ['Blue'], ['White'], ['Red (Givaudan label)']] },
-    desc: 'Concentrated perfume oil. The pack label states it is free from alcohol and made in the U.A.E.' },
   { id: 'al-madina-attar', name: 'Al Madina Attar', cat: 'perfumes', brand: 'Al Madina', price: 450, sample: true,
     imgs: ['madina'], size: '12 ml', notes: null, best: true, illustrative: true,
     desc: 'Attar in a glass bottle, presented in a green velvet box. A thoughtful gift.' },
@@ -81,5 +77,24 @@ const PRODUCTS = [
   { id: 'miswak', name: 'Miswak', cat: 'accessories', brand: 'Momin', price: 30, sample: true, imgs: ['stk-miswak'], stock: true,
     desc: '[Placeholder product. Add pack details and your own photo.]' },
   { id: 'humidifier', name: 'Humidifier', cat: 'accessories', brand: 'Generic', price: 650, sample: true, imgs: ['humidifier'],
-    desc: 'Compact USB-powered humidifier. [Add capacity and whether it can be used with fragrance oil.]' }
+    desc: 'Compact USB-powered humidifier. [Add capacity and whether it can be used with fragrance oil.]' },
+
+  { id: 'kannauj-set', name: 'Kannauj Attar Gift Box', cat: 'perfumes', brand: 'Kannauj Fragrance', price: 1500, sample: true,
+    imgs: ['kannauj'], size: 'Set of 6 · [bottle size to be added]', notes: null, illustrative: true,
+    desc: 'Six attar bottles in a black presentation box with gold lattice detail.' },
+  { id: 'abu-haami-set', name: 'Abu Haami Attar Gift Set', cat: 'perfumes', brand: 'Abu Haami', price: 1200, sample: true,
+    imgs: ['abu-haami'], size: 'Set of 6 · [bottle size to be added]', notes: null, illustrative: true,
+    desc: 'Six attars in one box: Mogra, Real Oud, Geeli Mitti, Kesar Chandan, Ruh Gulab and Kasturi.' },
+  { id: 'madhuban-attar', name: 'Kastoor Ras Madhuban Attar', cat: 'perfumes', brand: 'Nirmalaya', price: 350, sample: true,
+    imgs: ['nirmalaya'], size: null, notes: null, illustrative: true,
+    desc: 'Attar in a slide-out gift box with a peacock design.' },
+  { id: 'faransi-bakhoor', name: 'Faransi Emirates Lane Bakhoor', cat: 'bakhoor', brand: 'Faransi', price: 750, sample: true,
+    imgs: ['faransi'], size: '[weight to be added]', notes: null, illustrative: true,
+    desc: 'Bakhoor in a black jar. [Confirm the product name and whether the burner is included.]' },
+  { id: 'hamidi-black-musk', name: 'Muattar Black Musk', cat: 'bakhoor', brand: 'Hamidi', price: 650, sample: true,
+    imgs: ['hamidi'], size: '[weight to be added]', notes: null, illustrative: true,
+    desc: 'Black musk muattar in a ribbed jar with a gold lid. The burner shown is not listed as part of the product.' },
+  { id: 'nurah-bakhoor', name: 'Nurah Gissah Oud Bakhoor', cat: 'bakhoor', brand: 'Nurah', price: 450, sample: true,
+    imgs: ['nurah'], size: '[weight to be added]', notes: null, illustrative: true,
+    desc: 'Gissah oud bakhoor in an amber jar. The burner and tongs shown are not listed as part of the product.' }
 ];
